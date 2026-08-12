@@ -6,7 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: checkout code
-        uses:
+        uses: actions/checkout@v7
       - name: Build Docker image
         run: docker build -t devops-portfolio .
       - name: Test Docker image
