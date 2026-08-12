@@ -7,6 +7,8 @@ jobs:
     steps:
       - name: checkout code
         uses: actions/checkout@v7
+      - name: List out files
+        run : ls
       - name: Build Docker image
         run: docker build -t devops-portfolio .
       - name: Test Docker image
