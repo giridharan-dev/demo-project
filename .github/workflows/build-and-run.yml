@@ -1,6 +1,8 @@
 name: docker build
 on:
-  workflow_dispatch:
+  push:
+    branches:
+      - main
 jobs:
   docker-build:
     runs-on: ubuntu-latest
