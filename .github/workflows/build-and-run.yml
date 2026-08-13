@@ -19,4 +19,4 @@ jobs:
           username: ${{vars.DOCKER_USER_NAME}}
           password: ${{secrets.DOCKER_PASSWORD }}
       - name: Test Docker image
-        run: docker run -d -p 8080:80 devops-portfolio
+        run: docker run -d -p 8080:80 travisbickle24/demo-proj
