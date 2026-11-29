@@ -1,76 +1,100 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My DevOps Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Giridharan's DevOps portfolio — Linux, Docker, AWS, GitHub Actions and hands-on projects.">
+  <title>Giridharan | DevOps Portfolio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <header>
-        <h1>Giri's DevOps Portfolio</h1>
-        <p>DevOps Beginner | Linux | Docker | AWS</p>
-    </header>
-
-    <nav>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Giridharan home"><span class="brand-mark">G</span><span>giridharan<span class="accent">.dev</span></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="nav-cta">Contact</a>
     </nav>
+  </header>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            I am a beginner DevOps engineer learning Linux, Git,
-            Docker, AWS and CI/CD automation.
-        </p>
-    </section>
-
-    <section id="skills">
-        <h2>DevOps Skills</h2>
-
-        <div class="skills">
-            <div>Linux</div>
-            <div>Git & GitHub</div>
-            <div>Docker</div>
-            <div>AWS</div>
-            <div>GitHub Actions</div>
-            <div>CI/CD</div>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> OPEN TO DEVOPS INTERNSHIPS & ENTRY-LEVEL ROLES</p>
+        <h1>Building, automating<br>and learning in the <span class="gradient-text">cloud.</span></h1>
+        <p class="hero-lede">I'm Giridharan, an aspiring DevOps engineer focused on Linux, containers, cloud fundamentals and CI/CD automation. I learn by building and documenting practical projects.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="https://github.com/giridharan-dev" target="_blank" rel="noreferrer">GitHub profile</a>
         </div>
-    </section>
-
-    <section id="projects">
-        <h2>Projects</h2>
-
-        <div class="project">
-            <h3>Dockerized Portfolio</h3>
-            <p>
-                A simple HTML portfolio containerized using Docker
-                and automated using GitHub Actions.
-            </p>
+        <div class="hero-meta"><span>Based in India</span><span class="meta-separator">/</span><span>Continuous learner</span></div>
+      </div>
+      <div class="terminal" aria-label="Terminal showing DevOps tools">
+        <div class="terminal-bar"><div class="terminal-dots"><i></i><i></i><i></i></div><span>terminal — bash</span><span class="terminal-lock">●</span></div>
+        <div class="terminal-body">
+          <p><span class="prompt">giri@dev</span>:<span class="path">~</span>$ whoami</p>
+          <p class="terminal-output">aspiring-devops-engineer</p>
+          <p><span class="prompt">giri@dev</span>:<span class="path">~</span>$ skills --list</p>
+          <p class="terminal-output">linux · git · docker</p>
+          <p class="terminal-output">github-actions · aws · shell</p>
+          <p><span class="prompt">giri@dev</span>:<span class="path">~</span>$ status</p>
+          <p class="terminal-success">● building projects and improving every day</p>
+          <p><span class="prompt">giri@dev</span>:<span class="path">~</span>$ <span class="cursor"></span></p>
         </div>
-
-        <div class="project">
-            <h3>CI/CD Pipeline</h3>
-            <p>
-                Built a GitHub Actions workflow to automatically
-                build and test the Docker image.
-            </p>
-        </div>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
     </section>
 
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>Email: giridharann.dev@gmail.com</p>
-        <p>GitHub: https://github.com/giridharan-dev</p>
+    <section class="section" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>Learning by <span class="accent">doing.</span></h2></div>
+      <div class="about-grid">
+        <p class="about-lede">I’m building a strong foundation in the tools and practices used to ship and operate software reliably.</p>
+        <div class="about-detail"><p>My current focus is understanding how Linux systems, networking, containers and automation fit together in real workflows. I’m strengthening these fundamentals through hands-on projects rather than just collecting tools.</p><p>I’m looking for an opportunity where I can contribute, learn from experienced engineers and grow into a dependable DevOps professional.</p></div>
+      </div>
     </section>
 
-    <footer>
-        <p>© 2026 Giri | DevOps Portfolio</p>
-    </footer>
+    <section class="section" id="skills">
+      <div class="section-heading"><p class="eyebrow">02 / TOOLKIT</p><h2>Tools I'm working <span class="accent">with.</span></h2><p class="section-intro">A practical learning toolkit. Skill levels vary, and I'm actively improving through projects.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card"><span class="skill-number">01</span><h3>Linux</h3><p>Filesystem, permissions, users, processes and command-line basics.</p><span class="skill-tag">Operating systems</span></article>
+        <article class="skill-card"><span class="skill-number">02</span><h3>Git & GitHub</h3><p>Version control, repositories, branching and collaboration workflows.</p><span class="skill-tag">Version control</span></article>
+        <article class="skill-card"><span class="skill-number">03</span><h3>Docker</h3><p>Images, containers, Dockerfiles, ports and container workflows.</p><span class="skill-tag">Containers</span></article>
+        <article class="skill-card"><span class="skill-number">04</span><h3>GitHub Actions</h3><p>Workflow triggers, jobs, steps and automated build pipelines.</p><span class="skill-tag">CI/CD</span></article>
+        <article class="skill-card"><span class="skill-number">05</span><h3>AWS</h3><p>Foundational knowledge of EC2, S3, IAM, VPC and security groups.</p><span class="skill-tag">Cloud fundamentals</span></article>
+        <article class="skill-card"><span class="skill-number">06</span><h3>Networking & Shell</h3><p>Networking fundamentals and shell scripting for everyday automation.</p><span class="skill-tag">Automation</span></article>
+      </div>
+    </section>
 
+    <section class="section" id="projects">
+      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects, not just <span class="accent">theory.</span></h2><p class="section-intro">Small practical projects that help me understand how code moves through a development workflow.</p></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-top"><span class="project-index">PROJECT / 01</span><span class="project-icon">▣</span></div>
+          <h3>Dockerized portfolio</h3>
+          <p>A static portfolio served by Nginx in a Docker container, with GitHub Actions building and validating the container image.</p>
+          <div class="project-tags"><span>Docker</span><span>Nginx</span><span>GitHub Actions</span></div>
+          <a class="project-link" href="https://github.com/giridharan-dev/demo-project" target="_blank" rel="noreferrer">View source <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span class="project-index">PROJECT / 02</span><span class="project-icon">⌘</span></div>
+          <h3>Calculator CI pipeline</h3>
+          <p>A calculator application project used to practise Docker image creation and an automated GitHub Actions workflow.</p>
+          <div class="project-tags"><span>Docker</span><span>GitHub Actions</span><span>CI</span></div>
+          <a class="project-link" href="https://github.com/giridharan-dev/calc-proj" target="_blank" rel="noreferrer">View source <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <p class="eyebrow">04 / GET IN TOUCH</p>
+      <h2>Let's build something <span class="gradient-text">reliable.</span></h2>
+      <p>I'm open to DevOps internship and entry-level opportunities. If you're hiring or want to discuss a project, feel free to reach out.</p>
+      <div class="contact-actions"><a class="button button-primary" href="mailto:giridharann.dev@gmail.com">Email me <span aria-hidden="true">↗</span></a><a class="button button-secondary" href="https://github.com/giridharan-dev" target="_blank" rel="noreferrer">GitHub profile</a></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">G</span><span>giridharan<span class="accent">.dev</span></span></a><p>Designed and built with HTML, CSS, Docker and GitHub Actions.</p><span>© 2026 Giridharan</span></footer>
 </body>
 </html>
